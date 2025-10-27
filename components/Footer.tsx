@@ -1,3 +1,5 @@
+"use client";
+
 import { Skull, Twitter, Mail, MessageCircle, ArrowUp } from "lucide-react";
 import Link from "next/link";
 
